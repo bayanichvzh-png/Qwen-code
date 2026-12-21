@@ -1,0 +1,27 @@
+# Рабочие данные и базы (не загружать в репозиторий)
+data/
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Временные файлы Excel
+~$*
+
+# Окружение и кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Настройки редакторов
+.vscode/
+.idea/
